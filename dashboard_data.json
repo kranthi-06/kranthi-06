@@ -42,7 +42,7 @@
         {
             "name": "AI Plant Disease",
             "url": "https://ai-plant-disease-analysis.vercel.app/",
-            "status": "ONLINE",
+            "status": "OFFLINE",
             "tech": "PyTorch, OpenCV"
         },
         {
@@ -52,7 +52,7 @@
             "tech": "TensorFlow, NLP"
         }
     ],
-    "online_deployments": 3,
+    "online_deployments": 2,
     "current_focus": "Agentic AI &amp; Production Systems",
     "date": "December 23, 2026"
 }

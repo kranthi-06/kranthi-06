@@ -80,7 +80,7 @@
     <rect width="175" height="110" class="db-card"/>
     <rect width="175" height="110" class="db-card-border"/>
     <text x="20" y="32" class="db-label">Deployments</text>
-    <text x="20" y="72" class="db-value-sm">3</text>
+    <text x="20" y="72" class="db-value-sm">2</text>
     <circle cx="155" cy="30" r="6" class="db-dot-green" opacity="0.6"/>
     <text x="20" y="95" class="db-label" font-size="9" fill="#10B981">● PRODUCTION</text>
   </g>
